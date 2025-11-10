@@ -1,0 +1,5 @@
+{
+  "name": "Free Job Alert Clone",
+  "description": "A React-based clone of the FreeJobAlert.com website's UI, showcasing job listings for government positions. This application replicates the layout, color scheme, and component structure of the original site, providing a familiar user experience for finding job notifications.",
+  "requestFramePermissions": []
+}
